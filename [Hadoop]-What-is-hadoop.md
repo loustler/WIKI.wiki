@@ -8,7 +8,7 @@
   - 다양한 종류의 대규모 데이터로부터 저렴한 비용으로 가치를 추출, 데이터의 빠른 수집, 발굴, 분석을 지원하도록 고안된 차세대 기술 및 아키텍쳐
 
 ## BigData's 3Vs
- ![3Vs](../../blob/master/images/big-data-3vs.jpeg)
+ ![3Vs](../blob/master/images/big-data-3vs.jpeg)
 
  **3Vs**는
 
