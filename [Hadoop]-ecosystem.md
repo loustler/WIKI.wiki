@@ -1,6 +1,6 @@
 하둡 생태계라고도 부름<br>
 
-![Hadoop Ecosystem](../tree/master/images/hadoop_ecosystem.jpg)
+![Hadoop Ecosystem](../blob/master/images/hadoop/hadoop_ecosystem.jpg)
 
 1. 코디네이터
  - [Zookeeper](https://zookeeper.apache.org/)
